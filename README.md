@@ -26,8 +26,8 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**ShopFlow**](https://github.com/xylona666/shopflow-microservices) | Event-driven order system: gRPC between services, transactional outbox to Kafka, idempotent consumers, row-locking against overselling | Java 21 · Spring Boot · gRPC · Kafka · PostgreSQL · Docker |
-| [**docrag**](https://github.com/xylona666/docrag) | RAG service with hybrid search (pgvector + full-text, reciprocal rank fusion), cited answers and a retrieval eval in CI | Python · FastAPI · pgvector · OpenAI · Docker |
+| [**ShopFlow**](https://github.com/xylona666/ShopFlow_Java_microserver) | Event-driven order system: gRPC between services, transactional outbox to Kafka, idempotent consumers, row-locking against overselling | Java 21 · Spring Boot · gRPC · Kafka · PostgreSQL · Docker |
+| [**docrag**](https://github.com/xylona666/Docrag) | RAG service with hybrid search (pgvector + full-text, reciprocal rank fusion), cited answers and a retrieval eval in CI | Python · FastAPI · pgvector · OpenAI · Docker |
 | [**Serverless S3 Upload**](https://github.com/xylona666/Fovus_task_XIFAN) | Direct-to-S3 uploads with presigned URLs, job metadata in DynamoDB, deployed with AWS SAM | React · Lambda · API Gateway · S3 · DynamoDB |
 | [**Online Shop Analytics**](https://github.com/xylona666/E-Commerce-Business-Analys) | 180K order items → star schema → dashboard answering 8 business questions, with data-quality checks | SQL · DuckDB · Streamlit · Power BI |
 | [**GeoGraphAPI**](https://github.com/xylona666/GeoGraphAPI) | Shortest-route REST API (BFS) deployed on Azure | C# · ASP.NET Core · Azure |
