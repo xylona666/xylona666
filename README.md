@@ -2,6 +2,8 @@
 
 Software engineer focused on **backend systems and applied AI** — LLM agents, RAG, and the infrastructure that makes them reliable in production. I graduated from the University of Minnesota Twin Cities (B.A. Computer Science, Dec 2026) and I'm seeking new-grad / co-op software engineering roles across the US.
 
+📫 Let's connect: fli160085@gmail.com
+
 ### 💼 Experience
 
 **AI Software Engineering Intern — Prospect Equities, Chicago** *(Jul 2026 – Present)*
