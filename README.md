@@ -1,4 +1,4 @@
-### Hi, I'm Fiona 👋Looking for software engineer intern & New grad
+### Hi, I'm Fiona 👋 Looking for software engineer intern & New grad
 
 Software engineer focused on **backend systems and applied AI** — LLM agents, RAG, and the infrastructure that makes them reliable in production. I graduated from the University of Minnesota Twin Cities (B.A. Computer Science, Dec 2026) and I'm seeking new-grad / co-op software engineering roles across the US.
 
@@ -22,10 +22,22 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 - Built a user propensity model (XGBoost, Random Forest, AUC 0.79) that drove a +19% increase in test-drive bookings
 - Engineered SQL data pipelines over large-scale user logs; validated strategy with A/B testing alongside product and marketing
 
-### 🚀 Projects
+### 🚀 Featured projects
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**ShopFlow**](https://github.com/xylona666/shopflow-microservices) | Event-driven order system: gRPC between services, transactional outbox to Kafka, idempotent consumers, row-locking against overselling | Java 21 · Spring Boot · gRPC · Kafka · PostgreSQL · Docker |
+| [**docrag**](https://github.com/xylona666/docrag) | RAG service with hybrid search (pgvector + full-text, reciprocal rank fusion), cited answers and a retrieval eval in CI | Python · FastAPI · pgvector · OpenAI · Docker |
+| [**Serverless S3 Upload**](https://github.com/xylona666/Fovus_task_XIFAN) | Direct-to-S3 uploads with presigned URLs, job metadata in DynamoDB, deployed with AWS SAM | React · Lambda · API Gateway · S3 · DynamoDB |
+| [**Online Shop Analytics**](https://github.com/xylona666/E-Commerce-Business-Analys) | 180K order items → star schema → dashboard answering 8 business questions, with data-quality checks | SQL · DuckDB · Streamlit · Power BI |
+| [**GeoGraphAPI**](https://github.com/xylona666/GeoGraphAPI) | Shortest-route REST API (BFS) deployed on Azure | C# · ASP.NET Core · Azure |
+| [**Fiona AI Chat**](https://github.com/xylona666/FIona_AI_chat) | Real-time AI avatar of me over WebRTC with streamed LLM replies | Node.js · Express · OpenAI · WebRTC |
+
+**Also:**
 - **Doryo** — multi-agent AI coworker (Next.js, FastAPI, Letta Agents, Composio) integrating 15+ external tools, real-time WebSocket chat, AWS Lambda backend handling 1K+ requests/hour, Redis caching with 85% hit rate
 - **Enterprise Agentic AI Platform** — multi-agent workflows for real business tasks
 - **RLHF on T5** — human preference alignment with PPO/DPO
+
 ### I am working on 
 - **Multimodal AI Elderly Care Platform** — 3D human motion understanding, activity recognition and fall detection, with LLM agent workflows turning sensor events into daily reports and natural-language family updates
 ### 💻 My Tech Stack
@@ -37,6 +49,10 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge&logo=google&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -52,6 +68,8 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
