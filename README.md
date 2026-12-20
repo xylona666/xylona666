@@ -1,4 +1,4 @@
-### Hi, I'm Fiona 👋
+### Hi, I'm Fiona 👋Looking for software engineer intern & New grad
 
 Software engineer focused on **backend systems and applied AI** — LLM agents, RAG, and the infrastructure that makes them reliable in production. I graduated from the University of Minnesota Twin Cities (B.A. Computer Science, Dec 2026) and I'm seeking new-grad / co-op software engineering roles across the US.
 
@@ -28,11 +28,6 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 - **Doryo** — multi-agent AI coworker (Next.js, FastAPI, Letta Agents, Composio) integrating 15+ external tools, real-time WebSocket chat, AWS Lambda backend handling 1K+ requests/hour, Redis caching with 85% hit rate
 - **Enterprise Agentic AI Platform** — multi-agent workflows for real business tasks
 - **RLHF on T5** — human preference alignment with PPO/DPO
-
-### 🛠️ My Skills
-
-- **NAND-to-Computer:** Built a fully functional 16-bit computer from the ground up using HDL (simplified Verilog) — from NAND gates through ALU, CPU, and memory hierarchy.
-- *to be continued...*
 
 ### 💻 My Tech Stack
 
@@ -67,5 +62,4 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 
 ### 📫 Let's connect
 
-- LinkedIn: https://www.linkedin.com/in/xifanli666/
 - Email: fli160085@gmail.com
