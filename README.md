@@ -23,12 +23,11 @@ Software engineer focused on **backend systems and applied AI** — LLM agents, 
 - Engineered SQL data pipelines over large-scale user logs; validated strategy with A/B testing alongside product and marketing
 
 ### 🚀 Projects
-
-- **Multimodal AI Elderly Care Platform** — 3D human motion understanding, activity recognition and fall detection, with LLM agent workflows turning sensor events into daily reports and natural-language family updates
 - **Doryo** — multi-agent AI coworker (Next.js, FastAPI, Letta Agents, Composio) integrating 15+ external tools, real-time WebSocket chat, AWS Lambda backend handling 1K+ requests/hour, Redis caching with 85% hit rate
 - **Enterprise Agentic AI Platform** — multi-agent workflows for real business tasks
 - **RLHF on T5** — human preference alignment with PPO/DPO
-
+### I am working on 
+- **Multimodal AI Elderly Care Platform** — 3D human motion understanding, activity recognition and fall detection, with LLM agent workflows turning sensor events into daily reports and natural-language family updates
 ### 💻 My Tech Stack
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
